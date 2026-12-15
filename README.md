@@ -15,11 +15,15 @@ My GitHub info:
 
 ### On Going Project
 
-- [🚇 Shanghai Metro Isochrone | *JavaScript, Leaflet, Dijkstra, Python, GitHub Pages*](https://ghjohntseng.github.io/shanghai-metro-isochrone/)
+- [🚇 Shanghai Metro Isochrone | *JavaScript, Leaflet, Dijkstra, Probability Modeling, Python, GitHub Pages*](https://ghjohntseng.github.io/shanghai-metro-isochrone/)
 
--- An interactive commute map for the Shanghai Metro: pick any of 416 stations and see where you can get within 15 / 30 / 45 / 60 minutes. Travel times are computed, not hand-entered: segment running times are derived from first/last-train timetables, transfers use per-station walking times (same-platform, corridor, or exit-and-re-enter), and waits follow each line's headway by time of day. A Dijkstra search over a station@line graph finds the fastest route to every station in one pass. [Source code](https://github.com/ghjohntseng/shanghai-metro-isochrone)
+-- An interactive commute map for the Shanghai Metro: pick any of 416 stations and see where you can get within 15 / 30 / 45 / 60 minutes, or enter two workplaces to find where a couple should live. Travel times are computed, not hand-entered: segment running times are derived from first/last-train timetables, transfers use per-station walking times (same-platform, corridor, or exit-and-re-enter), and waits follow each line's headway by time of day. A Dijkstra search over a station@line graph finds the fastest route to every station in one pass; a reverse search gives home-to-work times. Instead of a single number, each route gets a full travel-time distribution: waits are modeled as uniform random variables and convolved exactly, giving the mean, median and 90th percentile (validated against a 200,000-run Monte Carlo simulation). [Source code](https://github.com/ghjohntseng/shanghai-metro-isochrone)
 
-**🚀 LIVE Map** - Choose an origin, drag the time limit, switch between rush hour / off-peak / late night, and get step-by-step routes with transfer details.
+**🚀 LIVE Map** - Choose an origin, drag the time limit, switch between rush hour / off-peak / late night, and plan by average time or by "90% sure I'm on time".
+
+**👫 Two-person home search** - Ranks stations where both commutes fit the limit, by fairness (the slower commute) or by total time, with both routes and their time distributions side by side.
+
+**📊 Features:** Step-by-step routes with transfer details, travel-time histograms, alternative routes compared by reliability, shareable links
 
 ⏱️ *Last updated: Dec 16, 2026*
 
