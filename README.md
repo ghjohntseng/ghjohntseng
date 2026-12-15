@@ -15,6 +15,14 @@ My GitHub info:
 
 ### On Going Project
 
+- [🚇 Shanghai Metro Isochrone | *JavaScript, Leaflet, Dijkstra, Python, GitHub Pages*](https://ghjohntseng.github.io/shanghai-metro-isochrone/)
+
+-- An interactive commute map for the Shanghai Metro: pick any of 416 stations and see where you can get within 15 / 30 / 45 / 60 minutes. Travel times are computed, not hand-entered: segment running times are derived from first/last-train timetables, transfers use per-station walking times (same-platform, corridor, or exit-and-re-enter), and waits follow each line's headway by time of day. A Dijkstra search over a station@line graph finds the fastest route to every station in one pass. [Source code](https://github.com/ghjohntseng/shanghai-metro-isochrone)
+
+**🚀 LIVE Map** - Choose an origin, drag the time limit, switch between rush hour / off-peak / late night, and get step-by-step routes with transfer details.
+
+⏱️ *Last updated: Dec 16, 2026*
+
 - [🕵️‍♂️ Unusual Options Flow Analyzer | *Python, Pandas, SQLAlchemy, APScheduler, HTML5/CSS3/JS, Streamlit,Polygon.io API, Cron*](https://ghjohntseng.github.io/Unusual_flow_database_dashboard/)
 
 -- An automated system to detect unusual options activity in the US stock market. This tool fetches daily options chain data from the Polygon.io API, calculates key metrics (ΔOI, estimated premium, IV change), and generates daily analysis reports. The entire workflow is automated via Cron jobs for end-of-day data collection and next-morning report generation.
