@@ -15,15 +15,21 @@ My GitHub info:
 
 ### On Going Project
 
-- [🚇 Shanghai Metro Isochrone | *JavaScript, Leaflet, Dijkstra, Probability Modeling, Python, GitHub Pages*](https://ghjohntseng.github.io/shanghai-metro-isochrone/)
+- [🚇 Metro Commute Map — Multi-City | *JavaScript, Leaflet, Dijkstra, Probability Modeling, Python, OpenCC, SVG, GitHub Pages*](https://ghjohntseng.github.io/metro-isochrone/)
 
--- An interactive commute map for the Shanghai Metro: pick any of 416 stations and see where you can get within 15 / 30 / 45 / 60 minutes, or enter two workplaces to find where a couple should live. Travel times are computed, not hand-entered: segment running times are derived from first/last-train timetables, transfers use per-station walking times (same-platform, corridor, or exit-and-re-enter), and waits follow each line's headway by time of day. A Dijkstra search over a station@line graph finds the fastest route to every station in one pass; a reverse search gives home-to-work times. Instead of a single number, each route gets a full travel-time distribution: waits are modeled as uniform random variables and convolved exactly, giving the mean, median and 90th percentile (validated against a 200,000-run Monte Carlo simulation). Available in Chinese, English, Japanese and Korean. [Try it live](https://ghjohntseng.github.io/shanghai-metro-isochrone/) · [Watch the demo video](https://ghjohntseng.github.io/shanghai-metro-isochrone/media/demo.mp4)
+-- A commute map for **Shanghai, Beijing, Guangzhou, Shenzhen and Hangzhou** (Hong Kong and Taipei planned): pick any station or any spot on the map and see where the metro takes you within 15 / 30 / 45 / 60 minutes, or enter two workplaces to find where a couple should live. Grown from the Shanghai version into a city-agnostic engine: each city is a data folder (network, headways, transfers, districts) loaded on demand. Network data for the new cities comes from AMap's subway map, kept in a separate data repository; segment running times are matched from first/last-train timetables (61–94% of segments, depending on the city) and the rest estimated from each line's own average speed, with hand-checked corrections for express lines. Routes come with full travel-time distributions (mean, median, 90th percentile), as in the Shanghai version. [Try it live](https://ghjohntseng.github.io/metro-isochrone/)
 
-**🚀 LIVE Map** - Choose an origin, drag the time limit, switch between rush hour / off-peak / late night, and plan by average time or by "90% sure I'm on time".
+**🌆 City picker** - A game-console style home screen with original City Pop illustrations of each city, drawn entirely in code (SVG).
 
-**👫 Two-person home search** - Ranks stations where both commutes fit the limit, by fairness (the slower commute) or by total time, with both routes and their time distributions side by side.
+**👫 Two-person home search** - Step-by-step guide, real addresses or map taps, and the area where both commutes fit highlighted on the map.
 
-**📊 Features:** Step-by-step routes with transfer details, travel-time histograms, alternative routes compared by reliability, shareable links
+**🌏 Features:** Five languages (Simplified & Traditional Chinese via OpenCC, English, Japanese, Korean), light / dark / neon themes, browse stations by district, "where am I", phone and desktop layouts, changelog / privacy / terms pages
+
+⏱️ *Last updated: Dec 17, 2026*
+
+- [🚇 Shanghai Metro Isochrone (the original, Shanghai only) | *JavaScript, Leaflet, Dijkstra, Probability Modeling*](https://ghjohntseng.github.io/shanghai-metro-isochrone/)
+
+-- Where the project started: all 416 Shanghai stations with per-platform transfer walks, and each route's travel-time distribution computed exactly by convolving uniform waits (validated against a 200,000-run Monte Carlo simulation). [Try it live](https://ghjohntseng.github.io/shanghai-metro-isochrone/) · [Watch the demo video](https://ghjohntseng.github.io/shanghai-metro-isochrone/media/demo.mp4)
 
 ⏱️ *Last updated: Dec 16, 2026*
 
