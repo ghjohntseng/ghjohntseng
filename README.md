@@ -48,7 +48,7 @@ I like building things end to end: from the data pipeline and the statistics und
 | Project | What it is | Stack |
 |---|---|---|
 | 🚇 [**Metro Commute Map**](https://ghjohntseng.github.io/metro-isochrone/) | See where the metro takes you in 15 / 30 / 45 / 60 minutes in Shanghai, Beijing, Guangzhou, Shenzhen and Hangzhou, or find where a couple should live given two workplaces. [Try it live](https://ghjohntseng.github.io/metro-isochrone/) | JavaScript, Leaflet, Dijkstra, probability modeling |
-| 💸 [**Rich Hands**](https://github.com/ghjohntseng/rich-hands) | A satisfying money-counting toy: flick bills in four currencies, build combos, unlock achievements, and go wild in the full-screen "club" mode. | HTML, SVG, Web Audio |
+| 💸 [**Rich Hands**](https://github.com/ghjohntseng/rich-hands) | A satisfying money-counting toy: flick bills in four currencies, build combos, unlock achievements, and go wild in the full-screen "club" mode. [Play it](https://claude.ai/artifact/UPXzP4Pw48KNu2YBgHUhdp) | HTML, SVG, Web Audio |
 | 🕵️ [**Unusual Options Flow Analyzer**](https://ghjohntseng.github.io/Unusual_flow_database_dashboard/) | Automated daily pipeline that pulls US options chains, flags unusual activity (ΔOI, premium, IV change) and publishes a live dashboard. | Python, SQLAlchemy, APScheduler, Polygon.io, Streamlit |
 
 <details>
